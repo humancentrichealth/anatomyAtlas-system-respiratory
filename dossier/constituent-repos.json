@@ -1,0 +1,8 @@
+{
+  "system": "respiratory",
+  "title": "Respiratory System (Upper/Lower Conducting Airway, Lungs, Alveoli, Pleura)",
+  "memberRepos": [
+    "anatomyAtlas-resp-airway",
+    "anatomyAtlas-resp-lungs"
+  ]
+}
